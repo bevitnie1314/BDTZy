@@ -1,4 +1,4 @@
-const correctPass = "2502";
+const correctPass = "2302";
 let enteredPass = "";
 const dots = document.querySelectorAll(".dot");
 const keys = document.querySelectorAll(".key[data-value]");
@@ -273,3 +273,4 @@ modal.addEventListener("click", (e) => {
     clearInterval(fireworkInterval);
   }
 });
+
